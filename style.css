@@ -35,12 +35,12 @@ body{
 h1{
   font-weight: bold;
   text-align: center;
-  color: #333;
+  color: #000000;
   position: relative;
 }
 
 #generate-btn{
-  background: linear-gradient(45deg, #667eea, #764ba2);
+  background: linear-gradient(45deg, #4f6cec, #9f65da);
   color: white;
   border: none;
   padding: 0.8rem 1.5rem;
